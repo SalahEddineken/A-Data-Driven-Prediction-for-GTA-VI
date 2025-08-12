@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA VI: A Data-Driven Success Forecast</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .stat-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <div class="container mx-auto px-4 py-8 md:py-12">
+
+        <header class="text-center mb-12 md:mb-16">
+            <h1 class="text-4xl md:text-6xl font-black text-white uppercase tracking-wider">
+                The <span style="color: #FF5733;">GTA VI</span> Phenomenon
+            </h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-400 max-w-3xl mx-auto">
+                A data-driven forecast predicting the monumental success of the next chapter in the Grand Theft Auto saga, based on historical dominance and unprecedented hype.
+            </p>
+        </header>
+
+        <main class="space-y-16">
+
+            <section id="legacy">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">A Legacy of Dominance</h2>
+                    <p class="mt-2 text-gray-400 max-w-2xl mx-auto">To understand the future, we must look at the past. The GTA franchise has consistently shattered industry records, building a massive global fanbase over decades.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                    <div class="md:col-span-1 flex justify-center">
+                         <div class="text-center p-8 rounded-lg stat-card w-full max-w-sm">
+                            <p class="text-2xl font-semibold text-gray-400">GTA V Global Sales</p>
+                            <p class="text-7xl font-black my-2" style="color: #33FF57;">50.8M</p>
+                            <p class="text-gray-500">Total units from the provided dataset, making it the top performer in the franchise's storied history.</p>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2 bg-gray-800 p-6 rounded-lg shadow-2xl">
+                        <h3 class="text-xl font-bold text-center mb-4">Historical Sales From Provided Data (Millions)</h3>
+                        <div class="chart-container">
+                            <canvas id="salesChart"></canvas>
+                        </div>
+                        <p class="text-center text-sm text-gray-500 mt-4">This chart aggregates and visualizes the global sales from the provided dataset, highlighting the commercial success of the franchise's most iconic titles.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hype">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">The Hype is Real</h2>
+                    <p class="mt-2 text-gray-400 max-w-2xl mx-auto">In the digital age, online engagement is the ultimate measure of anticipation. The GTA VI reveal didn't just generate buzz; it broke the internet.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                     <div class="md:col-span-2 bg-gray-800 p-6 rounded-lg shadow-2xl">
+                        <h3 class="text-xl font-bold text-center mb-4">Trailer Viewership: The Hype Multiplier</h3>
+                        <div class="chart-container">
+                            <canvas id="viewsChart"></canvas>
+                        </div>
+                         <p class="text-center text-sm text-gray-500 mt-4">Comparing the lifetime views of GTA reveal trailers demonstrates a quantum leap in audience anticipation and global interest over two decades.</p>
+                    </div>
+                    <div class="md:col-span-1 flex justify-center">
+                        <div class="text-center p-8 rounded-lg stat-card w-full max-w-sm">
+                            <p class="text-2xl font-semibold text-gray-400">GTA VI Trailer 1 Debut</p>
+                            <p class="text-7xl font-black my-2" style="color: #FF33A1;">93M</p>
+                            <p class="text-gray-500">Views within the first 24 hours, setting a new YouTube record for a non-music video debut.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projections">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Forecasting the Future</h2>
+                    <p class="mt-2 text-gray-400 max-w-2xl mx-auto">Combining historical data with current hype allows us to project the potential impact of Grand Theft Auto VI.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-6 rounded-lg text-center stat-card">
+                        <div class="text-5xl mb-4" style="color: #3357FF;">💰</div>
+                        <h3 class="text-2xl font-bold mb-2">Record-Breaking Sales</h3>
+                        <p class="text-gray-400">With unprecedented anticipation, GTA VI is projected to surpass its predecessors, with a lifetime sales potential exceeding <span class="font-bold text-white">200 million copies</span>.</p>
+                    </div>
+                    <div class="p-6 rounded-lg text-center stat-card">
+                        <div class="text-5xl mb-4" style="color: #FF5733;">🌍</div>
+                        <h3 class="text-2xl font-bold mb-2">Cultural Juggernaut</h3>
+                        <p class="text-gray-400">The game is set to dominate not just the gaming world but the broader cultural conversation, influencing media, trends, and online discourse for years to come.</p>
+                    </div>
+                    <div class="p-6 rounded-lg text-center stat-card">
+                        <div class="text-5xl mb-4" style="color: #A133FF;">🔄</div>
+                        <h3 class="text-2xl font-bold mb-2">Long-Term Engagement</h3>
+                        <p class="text-gray-400">A new, evolved *Grand Theft Auto Online* will likely accompany the release, ensuring a decade or more of continuous player engagement and revenue.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-16 border-t border-gray-800 pt-6">
+            <p class="text-gray-500">Analysis and visualization by <span class="font-semibold text-gray-400">SalahEddine Kennouda</span>.</p>
+            <p class="text-sm text-gray-600 mt-1">Based on public sales data and YouTube analytics.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function wrapLabel(label, maxWidth) {
+            const words = label.split(' ');
+            let lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if ((currentLine + ' ' + words[i]).length > maxWidth) {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                } else {
+                    currentLine += ' ' + words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+        
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+        
+        const sharedChartOptions = {
+            maintainAspectRatio: false,
+            responsive: true,
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    grid: {
+                        color: 'rgba(255, 255, 255, 0.1)'
+                    },
+                    ticks: {
+                        color: '#9ca3af',
+                        font: {
+                            size: 12
+                        }
+                    }
+                },
+                x: {
+                    grid: {
+                        display: false
+                    },
+                    ticks: {
+                        color: '#9ca3af',
+                        font: {
+                            size: 12
+                        }
+                    }
+                }
+            },
+            plugins: {
+                legend: {
+                    display: false
+                },
+                tooltip: {
+                    backgroundColor: '#1f2937',
+                    titleFont: {
+                        size: 14,
+                        weight: 'bold'
+                    },
+                    bodyFont: {
+                        size: 12
+                    },
+                    padding: 10,
+                    cornerRadius: 4,
+                    displayColors: false,
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            }
+        };
+
+        const salesCtx = document.getElementById('salesChart').getContext('2d');
+        const salesChart = new Chart(salesCtx, {
+            type: 'bar',
+            data: {
+                labels: ['GTA V', 'GTA: San Andreas', 'GTA IV', 'GTA: Vice City', 'GTA III'],
+                datasets: [{
+                    label: 'Global Sales (Millions)',
+                    data: [50.84, 22.76, 21.59, 16.15, 13.1],
+                    backgroundColor: ['#33FF57', '#33A1FF', '#A133FF', '#FF33A1', '#FF5733'],
+                    borderColor: ['#33FF57', '#33A1FF', '#A133FF', '#FF33A1', '#FF5733'],
+                    borderWidth: 1,
+                    borderRadius: 4
+                }]
+            },
+            options: sharedChartOptions
+        });
+
+        const viewsCtx = document.getElementById('viewsChart').getContext('2d');
+        const viewsChart = new Chart(viewsCtx, {
+            type: 'bar',
+            data: {
+                labels: [
+                    wrapLabel('GTA III Reveal (2001)', 16), 
+                    wrapLabel('GTA: SA Reveal (2004)', 16),
+                    wrapLabel('GTA IV Reveal (2007)', 16),
+                    wrapLabel('GTA V Reveal (2011)', 16), 
+                    wrapLabel('GTA VI Reveal (2023)', 16)
+                ],
+                datasets: [{
+                    label: 'YouTube Views (Millions)',
+                    data: [1.1, 3.5, 8.4, 123, 190],
+                    backgroundColor: ['#A133FF', '#33A1FF', '#33FF57', '#FF5733', '#FF33A1'],
+                    borderColor: ['#A133FF', '#33A1FF', '#33FF57', '#FF5733', '#FF33A1'],
+                    borderWidth: 1,
+                    borderRadius: 4
+                }]
+            },
+            options: sharedChartOptions
+        });
+
+    </script>
+
+</body>
+</html>
